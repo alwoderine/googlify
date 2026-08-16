@@ -1,0 +1,18 @@
+# Build output / packaged extension
+*.zip
+dist/
+build/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node (only if tooling is added later)
+node_modules/
+npm-debug.log*
